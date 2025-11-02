@@ -14,5 +14,6 @@ Python is a versatile and powerful programming language known for its simplicity
 - Automation and Scripting
 - Game Development
 - Desktop GUI Applications
+- very easy language for dsa and ml
 
 Python is an excellent choice for both beginners and experienced developers due to its flexibility and ease of use.
